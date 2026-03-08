@@ -1,0 +1,219 @@
+* {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Navbar */
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Banner */
+
+#banner {
+    display: flex;
+    justify-content: space-around;
+    background-color: #FEEAE9;
+    padding: 50px;
+    margin-top: 30px;
+    align-items: center;
+    border-radius: 10px;
+     margin-bottom: 20px;
+
+}
+
+#banner-text button {
+    background-color: #FF136F;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+/* all category cards */
+.category-container{
+    display: flex;
+    justify-content: space-between; 
+    gap: 20px; 
+    padding: 20px;
+}
+.category-card{
+    display: flex;
+    align-items: center; 
+    justify-content: space-around; 
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1; 
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card.watch{
+    background-color: #FF9C35;
+}
+
+.category-card.bag{
+    background-color: #FF136F;
+}
+
+.category-card.shoes{
+    background-color: #3F07F8;
+}
+
+
+.category-card img{
+    height: 50px; 
+    margin-left: 10px;
+}
+
+
+
+
+/* card */
+
+.product-section h1{
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.cards-container{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+}
+
+
+.product-card{
+    flex: 1;
+    min-width: 250px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.product-card img{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+
+.product-card h1{
+    align-self: flex-start;
+    margin-bottom: 15px;
+}
+
+
+.product-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.product-info button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.product-info h3:last-child{
+    font-weight: bold;
+}
+
+
+
+
+
+
+.newsletter-footer{
+    background-color: #FFF2F1;
+    color: black;
+    padding: 80px 30px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.newsletter-content h1{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.newsletter-content p{
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #8f8a8a;
+}
+
+
+.newsletter-form input[type="email"]{
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px 0 0 5px; 
+    width: 300px;
+    outline: none;
+}
+
+.newsletter-form button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 0 5px 5px 0; 
+    background-color: #FF136F;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 1200px) {
+    #banner-text h1 { font-size: 40px; }
+    #banner-text h2 { font-size: 25px; }
+    #banner-text h4 { font-size: 14px; }
+    #banner img { max-width: 90%; height: auto; }
+}
+
+@media (max-width: 992px) {
+    .category-container { flex-wrap: wrap; gap: 15px; }
+    .category-card { flex: 1 1 45%; } 
+
+    .cards-container { flex-direction: column; gap: 20px; }
+
+    .newsletter-form input[type="email"] { width: 250px; }
+}
+
+@media (max-width: 640px) {
+    #banner { flex-direction: column; padding: 30px; }
+    #banner-text h1 { font-size: 28px; text-align: center; }
+    #banner-text h2 { font-size: 20px; text-align: center; }
+    #banner-text h4 { font-size: 12px; text-align: center; }
+
+    .category-container { flex-direction: column; gap: 15px; align-items: center; }
+    .category-card { flex: 1 1 100%; justify-content: center; }
+
+    .cards-container { flex-direction: column; align-items: center; gap: 20px; }
+    .product-card h1 { text-align: center; }
+
+    .newsletter-form { flex-direction: column; gap: 10px; align-items: center; }
+    .newsletter-form input[type="email"] { width: 100%; max-width: 300px; border-radius: 5px; }
+    .newsletter-form button { width: 100%; max-width: 150px; border-radius: 5px; }
+
+    #banner img { max-width: 100%; height: auto; }
+}
